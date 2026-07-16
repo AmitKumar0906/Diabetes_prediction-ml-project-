@@ -306,7 +306,7 @@ You are free to use, modify, and distribute this project for educational and res
 Aspiring Data Scientist | Machine Learning Enthusiast
 
 - 💼 LinkedIn: www.linkedin.com/in/amit-kumar-singh2006
-- 🐙 GitHub: [https://github.com/your-username](https://github.com/AmitKumar0906)
+- 🐙 GitHub: https://github.com/AmitKumar0906
 - 📧 Email: your-email@example.com
 
 ---
